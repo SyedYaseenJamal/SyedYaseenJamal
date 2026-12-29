@@ -17,13 +17,20 @@ I like working on the handoff between a conversation and the next action. For a 
 | Project | What I built | Core technologies |
 | :--- | :--- | :--- |
 | **[Tradie AI Voice Agent](https://miaai.com.au/)** | A voice agent for tradespeople in Australia and New Zealand. It takes calls, asks about the job and its urgency, and records the customer's preferred time. | NestJS, Asterisk ARI, OpenAI Realtime, ElevenLabs |
-| **[VOXA Cloud Telephony](https://app.crmvoxa.com/)** | A browser dialer and call center backend. Agents can hold and transfer calls, while supervisors can coach an agent during a live call. | Express, MongoDB, WebRTC, Next.js |
-| **[JustMobile & Bele AI](https://justmobile.ai/)** | A customer portal for activating SIMs, transferring numbers, and managing bills, with an AI assistant for support questions. | Next.js, NestJS, MongoDB, SOAP |
+| **[JustMobile MVNO & Bele AI](https://justmobile.ai/)** | A customer portal for activating SIMs, transferring numbers, and managing bills, with an AI assistant for support questions. | Next.js, NestJS, MongoDB, SOAP |
+| **[Voxa Cloud Telephony CRM](https://app.crmvoxa.com/)** | A browser dialer and call center backend. Agents can hold and transfer calls, while supervisors can coach an agent during a live call. | Express, MongoDB, WebRTC, Next.js |
 | **DealerSocket Campaign Engine** | A tool that turns dealership spreadsheets and PDFs into service reminders. Staff can save column mappings, preview recipients, and send reminders by SMS, email, or voice. | Next.js, NestJS, TypeScript, MongoDB |
-| **Mister Minit AI SMS** | A missed-call workflow that replies by text using the right store's details, local time, and holiday schedule. Staff can review the conversation in a dashboard. | React, NestJS, MongoDB |
-| **FBR Digital Invoicing** | An Angular invoice editor and a .NET API for seller records, line items, and QR receipts. The public API includes a mock FBR service for testing. | Angular, ASP.NET Core 8, EF Core, SQL Server |
+| **Mister Minit AI SMS & Ops** | A missed-call workflow that replies by text using the right store's details, local time, and holiday schedule. Staff can review the conversation in a dashboard. | React, NestJS, MongoDB |
+| **FBR Digital Invoicing Suite** | An Angular invoice editor and a .NET API for seller records, line items, and QR receipts. The public API includes a mock FBR service for testing. | Angular, ASP.NET Core 8, EF Core, SQL Server |
 
 [Explore the six case studies on my portfolio →](https://www.syedyaseenjamal.dev/#work)
+
+## More systems I built at Neximet
+
+- **Infinet Broadband Voice AI Agent** connects phone support to Splynx so callers can check broadband packages and receive follow-up emails.
+- **Fleet 360 Operations API** lets agencies manage regional offices, drivers, and vehicle assignments through a NestJS API with separate sign-in flows for agency and platform users.
+- **Pentana & PartsCheck Windows RPA** automates parts quotes across Microcat, PartsCheck, and Pentana PowerLink using Python and Windows UI Automation.
+- **ERPNext Custom Budgeting Module** adds project budgets to ERPNext and limits access to financial data by role using Python and Frappe.
 
 ## Public repositories
 
@@ -33,7 +40,6 @@ I like working on the handoff between a conversation and the next action. For a 
 | **[TradieVoiceAgent](https://github.com/SyedYaseenJamal/TradieVoiceAgent)** | See how the [voice service](https://github.com/SyedYaseenJamal/TradieVoiceAgent/blob/main/src/voice/voice.service.ts) turns a browser conversation into a booking with seven fields and saves it in MongoDB. |
 | **[fleet360](https://github.com/SyedYaseenJamal/fleet360)** | The [driver service](https://github.com/SyedYaseenJamal/fleet360/blob/main/src/modules/drivers/driver.service.ts) shows how vehicle assignments stay scoped to each agency. |
 | **FBR [frontend](https://github.com/SyedYaseenJamal/FBR_FE) · [API](https://github.com/SyedYaseenJamal/FBR_Invoicing_Integration)** | Trace an invoice from the [Angular form](https://github.com/SyedYaseenJamal/FBR_FE/blob/main/src/app/dashboard/dashboard/components/invoice/invoice.component.ts) to the [C# service](https://github.com/SyedYaseenJamal/FBR_Invoicing_Integration/blob/main/Services/InvoiceServices.cs). |
-| **[Stock_Managment](https://github.com/SyedYaseenJamal/Stock_Managment)** | Explore [stock queries](https://github.com/SyedYaseenJamal/Stock_Managment/blob/main/Repository/StockRepository.cs) that filter companies by name or ticker symbol. |
 
 ## Technical skills
 
@@ -67,7 +73,7 @@ I like working on the handoff between a conversation and the next action. For a 
 ## Experience
 
 **Software Engineer · Neximet**  
-Alongside my telecom work, I've built an ISP voice assistant that looks up plans through Splynx, automated parts quotes across Windows desktop apps with Python, and added project budgeting controls to ERPNext.
+I take projects from database design and API contracts through deployment. That includes writing tests for voice workflows, documenting endpoints with OpenAPI, and handling reconnects when a phone system drops its connection.
 
 ## Connect
 
