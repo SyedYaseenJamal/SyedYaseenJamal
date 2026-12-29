@@ -1,6 +1,6 @@
 # Hi, I'm Syed Yaseen Jamal
 
-**Full-Stack & Voice AI Engineer** · Neximet · Karachi, Pakistan
+**Full-Stack Software Engineer** · Neximet · Karachi, Pakistan
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-syedyaseenjamal.dev-116B60?style=flat-square)](https://www.syedyaseenjamal.dev/)
 [![Selected work](https://img.shields.io/badge/Selected_work-Case_studies-2257A5?style=flat-square)](https://www.syedyaseenjamal.dev/#work)
@@ -8,9 +8,9 @@
 
 ## About me
 
-I build AI voice agents, telecom APIs, and customer portals at **Neximet**. Most of my work is in TypeScript, from NestJS services that handle live calls to Next.js dashboards that teams use to follow up.
+I build customer portals, telecom APIs, and business software at **Neximet**. I work primarily in TypeScript, using NestJS for backend services and Next.js for web apps.
 
-I like working on the handoff between a conversation and the next action. For a plumber taking an emergency call, that means capturing the fault, address, and urgency. For a retailer returning a missed call by text, it means checking the right store's holiday hours before replying.
+My projects range from a portal where customers can activate a SIM and transfer their number to a dealership dashboard that turns spreadsheets into service reminders.
 
 ## Featured projects
 
@@ -49,7 +49,7 @@ I like working on the handoff between a conversation and the next action. For a 
 ![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**Voice AI & telephony**  
+**AI & telephony**  
 ![OpenAI Realtime](https://img.shields.io/badge/OpenAI_Realtime-126B5A?style=flat-square)
 ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-191919?style=flat-square)
 ![Asterisk ARI](https://img.shields.io/badge/Asterisk_ARI-BA5100?style=flat-square)
@@ -73,8 +73,8 @@ I like working on the handoff between a conversation and the next action. For a 
 ## Experience
 
 **Software Engineer · Neximet**  
-I take projects from database design and API contracts through deployment. That includes writing tests for voice workflows, documenting endpoints with OpenAPI, and handling reconnects when a phone system drops its connection.
+I take projects from database design and API contracts through deployment. That includes testing call handling, documenting endpoints with OpenAPI, and handling reconnects when a phone system drops its connection.
 
 ## Connect
 
-I'm open to select freelance and contract projects. If you're building a voice agent, customer portal, or API integration, [send me a brief](https://www.syedyaseenjamal.dev/#contact) or email [yaseenjamal.70.syj@gmail.com](mailto:yaseenjamal.70.syj@gmail.com).
+I'm open to select freelance and contract projects. If you're building a web app, customer portal, or API integration, [send me a brief](https://www.syedyaseenjamal.dev/#contact) or email [yaseenjamal.70.syj@gmail.com](mailto:yaseenjamal.70.syj@gmail.com).
