@@ -4,6 +4,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-syedyaseenjamal.dev-116B60?style=flat-square)](https://www.syedyaseenjamal.dev/)
 [![Selected work](https://img.shields.io/badge/Selected_work-Case_studies-2257A5?style=flat-square)](https://www.syedyaseenjamal.dev/#work)
+[![Gold V7 Live](https://img.shields.io/badge/Gold_V7_Live-gold.syedyaseenjamal.dev-B8860B?style=flat-square)](https://gold.syedyaseenjamal.dev/)
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-B43D32?style=flat-square&logo=gmail&logoColor=white)](mailto:yaseenjamal.70.syj@gmail.com)
 
 ## About me
@@ -16,6 +17,7 @@ My projects range from a portal where customers can activate a SIM and transfer 
 
 | Project | What I built | Core technologies |
 | :--- | :--- | :--- |
+| **[Gold Intraday V7](https://gold.syedyaseenjamal.dev/)** | An intraday XAUUSD trading bot and public telemetry dashboard tracking two live MT5 demo accounts on Azure Linux alongside seven years of simulated backtest results ([case study](https://www.syedyaseenjamal.dev/work/goldv7)). | MQL5, Next.js, Express, MongoDB, Azure Linux |
 | **[Tradie AI Voice Agent](https://miaai.com.au/)** | A voice agent for tradespeople in Australia and New Zealand. It takes calls, asks about the job and its urgency, and records the customer's preferred time. | NestJS, Asterisk ARI, OpenAI Realtime, ElevenLabs |
 | **[JustMobile MVNO & Bele AI](https://justmobile.ai/)** | A customer portal for activating SIMs, transferring numbers, and managing bills, with an AI assistant for support questions. | Next.js, NestJS, MongoDB, SOAP |
 | **[Voxa Cloud Telephony CRM](https://app.crmvoxa.com/)** | A browser dialer and call center backend. Agents can hold and transfer calls, while supervisors can coach an agent during a live call. | Express, MongoDB, WebRTC, Next.js |
@@ -23,7 +25,7 @@ My projects range from a portal where customers can activate a SIM and transfer 
 | **Mister Minit AI SMS & Ops** | A missed-call workflow that replies by text using the right store's details, local time, and holiday schedule. Staff can review the conversation in a dashboard. | React, NestJS, MongoDB |
 | **FBR Digital Invoicing Suite** | An Angular invoice editor and a .NET API for seller records, line items, and QR receipts. The public API includes a mock FBR service for testing. | Angular, ASP.NET Core 8, EF Core, SQL Server |
 
-[Explore the six case studies on my portfolio →](https://www.syedyaseenjamal.dev/#work)
+[Explore the seven case studies on my portfolio →](https://www.syedyaseenjamal.dev/#work)
 
 ## More systems I built at Neximet
 
@@ -48,6 +50,7 @@ My projects range from a portal where customers can activate a SIM and transfer 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MQL5](https://img.shields.io/badge/MQL5-C99432?style=flat-square)
 
 **AI & telephony**  
 ![OpenAI Realtime](https://img.shields.io/badge/OpenAI_Realtime-126B5A?style=flat-square)
